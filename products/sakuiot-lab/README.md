@@ -1,22 +1,27 @@
 # SakuIoT Lab
 
-Interactive, mobile-first IoT learning lab in Bahasa Indonesia.
+SakuIoT Lab is an Indonesian-language, mobile-first IoT learning product concept. Its MVP has been prepared as local delivery artifacts: a standalone browser demo, editable source bundle, and a separate licensed ESP32 starter-project pack.
 
-This product contains three deterministic browser labs:
-- Kebun Pintar: soil-moisture, temperature/humidity, pump and fan logic.
-- Penjaga Tandon: water level, fill-pump and overflow logic.
-- Ruang Hemat Energi: presence, relative brightness, lighting and ventilation logic.
+## Product scope
 
-The downloadable single-file HTML is compressed as `dist/SakuIoT-Lab.html.gz`. Download it and decompress it to `SakuIoT-Lab.html`; it runs locally in a modern browser without a server or network connection.
+- Kebun Pintar: soil-moisture and temperature rules for a low-voltage pump and fan.
+- Penjaga Tandon: water-level, fill-pump and overflow-warning rules.
+- Ruang Hemat Energi: occupancy, relative-brightness and ventilation rules.
 
-## Commercial pack
+The browser experience is a deterministic teaching rule engine, not a circuit simulator or MCU emulator. Firmware is starter code and has not been physically validated by the publisher. It requires sensor calibration, electrical checks and low-voltage-only testing.
 
-The paid Starter Pack is distributed separately from this public repository. It includes three ESP32 PlatformIO starter projects, BOM files, pin maps, calibration notes, lesson plans, test checklists and a plain-language license. The paid ZIP must not be committed here.
+## Current repository checkpoint
 
-## Scope and safety
+This README is the initial product entrypoint on an isolated feature branch. The full local source and downloadable release artifacts have not yet been committed into this repository. Do not treat this directory as a complete deployable source tree.
 
-The browser is a deterministic rule-engine teaching aid, not a circuit simulator or MCU emulator. Firmware is starter code and has not been physically validated by the publisher. Calibrate actual sensors, verify voltage and pinout, and use low-voltage DC loads with appropriate drivers. Never connect beginner projects to mains electricity.
+## Planned distribution
 
-## Local verification
+- Free: interactive browser demo.
+- Paid Individual Starter Pack: three editable ESP32 projects, BOM, wiring maps, guides and lesson activities.
+- Paid Teacher/Classroom Pack: the same content with a one-teacher/one-class license.
 
-Run `npm test`, `npm run check`, `npm run build:firmware-fixtures` and `npm run build:single`. The PlatformIO cloud workflow compiles all three generated ESP32 firmware fixtures.
+Prices remain hypotheses until real customer validation. Storefront setup, identity verification, payout configuration and publishing remain separate seller actions.
+
+## Safety
+
+Use low-voltage DC loads with suitable drivers. Never connect beginner projects to mains electricity. No hardware is included and no physical validation or guaranteed savings/yield is claimed.
